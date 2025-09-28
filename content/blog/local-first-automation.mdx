@@ -1,0 +1,24 @@
+---
+title: "Designing Agen for local-first automation"
+date: "2024-08-12"
+tags:
+  - architecture
+  - automation
+excerpt: "Why the Planner + Checker + Builder loop runs entirely on-device."
+---
+
+## Overview
+
+Agen executes a deterministic pipeline across Desktop-Commander, Context7, DuckDuckGo, SequentialThinking, Filesystem, Review, and Memory. Each step emits structured artifacts with stable identifiers.
+
+### Workspace scope
+
+The runtime restricts filesystem access to `%USERPROFILE%\Desktop\AgenWS\`. MCP servers mount this directory and cannot traverse outside the boundary.
+
+### Deterministic plans
+
+Plans are YAML documents validated by Zod schemas before execution. Execution order is fixed and retries pick up from the most recent successful artifact.
+
+### Review gates
+
+Review hooks evaluate diffs using Vitest and static analysis. Failing checks block promotion until the operator resolves issues.

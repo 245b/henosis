@@ -1,0 +1,29 @@
+---
+title: "Install"
+description: "Setup requirements"
+order: 2
+---
+
+## Requirements
+
+- Windows 11 with PowerShell 7+
+- Node.js 22 LTS
+- DeepSeek API key for `deepseek-chat`
+
+## Steps
+
+1. Download `Agent.exe` and place it under `%USERPROFILE%\Desktop\Tools\` or another directory you control.
+2. Create `%USERPROFILE%\Desktop\AgenWS\config.json` containing:
+
+```json
+{
+  "deepseekApiKey": "sk-..."
+}
+```
+
+3. Run `Agent config init` to verify the configuration. The command prompts before overwriting existing files.
+4. Optionally add the executable directory to your `PATH` manually so `Agent` resolves globally.
+
+## macOS and Linux
+
+Support is planned. Follow the roadmap for updates.

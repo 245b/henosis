@@ -1,0 +1,36 @@
+---
+title: "MCP"
+description: "Connecting MCP servers"
+order: 5
+---
+
+## Overview
+
+Agen speaks to MCP servers over stdio. Each server starts lazily when first addressed.
+
+## Configuration
+
+Define servers in `%USERPROFILE%\Desktop\AgenWS\config.json`:
+
+```json
+{
+  "deepseekApiKey": "sk-...",
+  "mcpServers": {
+    "context7": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--name",
+        "mcp_context7",
+        "mcp/context7@sha256:1174e6a2..."
+      ]
+    }
+  }
+}
+```
+
+## Failure handling
+
+Agen restarts a server once if the process exits unexpectedly. Persistent failures stop the pipeline and surface diagnostics in the review step.

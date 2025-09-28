@@ -1,0 +1,36 @@
+---
+title: "Plans"
+description: "YAML plan schema"
+order: 4
+---
+
+## Schema
+
+Plans define ordered steps:
+
+```yaml
+version: 1
+name: update-dependency
+steps:
+  - id: fetch-context
+    uses: context7.retrieve
+    with:
+      query: "latest release notes"
+  - id: plan-mutation
+    uses: sequentialthinking.plan
+    timeout: 1800
+  - id: apply
+    uses: filesystem.apply
+    with:
+      patches:
+        - path: package.json
+          op: update
+```
+
+## Validation
+
+Agen validates each plan against a Zod schema before execution. Unknown fields fail the run to preserve determinism.
+
+## Artifacts
+
+Each step emits an artifact stored under `history.json` and the project directory. Artifacts include stdout, stderr, and structured summaries.
