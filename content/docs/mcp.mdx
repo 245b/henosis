@@ -1,0 +1,35 @@
+---
+title: MCP
+description: Configure Model Context Protocol servers.
+---
+
+# MCP integration
+
+Agen launches MCP servers over stdio. Each server runs inside Docker with pinned digests.
+
+## Configuration
+
+```json
+{
+  "deepseekApiKey": "sk-XXXX",
+  "mcpServers": {
+    "context7": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "--name",
+        "mcp_context7",
+        "mcp/context7@sha256:1174e6a29634a83b2be93ac1fefabf63265f498c02c72201fe3464e687dd8836"
+      ]
+    }
+  }
+}
+```
+
+Agen restarts each server once if the process exits unexpectedly.
+
+## Custom servers
+
+Add entries with `command` and `args`. Agen validates digest pinning and stops if a mismatch occurs.

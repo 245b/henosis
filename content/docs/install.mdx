@@ -1,0 +1,24 @@
+---
+title: Install
+description: Setup Agen CLI on Windows with Node SEA bundle.
+---
+
+# Install
+
+## Prerequisites
+
+- Windows 11 64-bit with PowerShell 7+
+- Node.js 22 LTS for validation scripts
+- Docker Desktop for MCP server containers (optional for local testing)
+
+## Steps
+
+1. Download `Agent.exe` from the [download page](/download).
+2. Place the binary in `%USERPROFILE%\\Desktop\\AgenWS\\bin`.
+3. Run PowerShell: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+4. Execute `./Agent.exe config init` and provide the DeepSeek API key.
+5. Start your first workspace: `./Agent.exe project new research`.
+
+## macOS and Linux
+
+Cross-platform builds land later in the roadmap. Follow the roadmap page for status updates.

@@ -1,0 +1,18 @@
+---
+title: Designing the Agen pipeline
+description: Anatomy of the Desktop-Commander to Memory sequence.
+date: 2025-05-20
+tags: [pipeline, mcp]
+---
+
+# Designing the Agen pipeline
+
+The pipeline enforces order: Desktop-Commander → Context7 → DuckDuckGo → SequentialThinking → Filesystem → Review → Memory.
+
+## Deterministic restarts
+
+Each step runs under Docker with `--rm` and pinned digests. Agen restarts a crashed server once to avoid flapping loops.
+
+## Review-first
+
+We refuse to write diffs to disk until Review confirms lint and tests succeeded. This keeps history reproducible.

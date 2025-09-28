@@ -1,0 +1,30 @@
+---
+title: Plans
+description: Define deterministic YAML plans for Agen.
+---
+
+# Plans
+
+Plans orchestrate deterministic execution. Each file uses YAML with explicit steps and guardrails.
+
+```yaml
+name: sample
+workspace: %USERPROFILE%\\Desktop\\AgenWS\\demo
+pipeline:
+  - stage: analyze
+    run: agen chat --input tasks/analyze.md
+  - stage: build
+    run: agen run --plan plans/build.yaml
+  - stage: review
+    run: agen review
+```
+
+## Schema
+
+- `name` — Identifier stored in `history.json`.
+- `workspace` — Absolute path under `%USERPROFILE%\\Desktop\\AgenWS`.
+- `pipeline` — Ordered array of stages executed sequentially.
+
+## Validation
+
+Agen validates the schema with Zod before dispatching the first command. Any mismatch halts the run.

@@ -1,0 +1,18 @@
+---
+title: Start here
+description: Orientation for Agen CLI and workspace model.
+---
+
+# Start here
+
+Agen runs as a local-first CLI for Windows. All workspaces live under `%USERPROFILE%\\Desktop\\AgenWS`. Each project folder keeps a `history.json` ledger and stored artifacts.
+
+## Core concepts
+
+- **Workspace root** — `config.json` defines MCP servers, credentials, and feature flags. Agen never mutates this file without explicit consent.
+- **Mandatory pipeline** — Desktop-Commander → Context7 → DuckDuckGo → SequentialThinking → Filesystem → Review → Memory. Agen restarts crashed servers once per run.
+- **Plans** — YAML manifests specifying tasks, commands, and exit criteria. Plans are immutable once execution begins.
+
+## Next steps
+
+Read the install guide, run `agen config init`, and verify servers with `agen mcp test all` before launching a project.

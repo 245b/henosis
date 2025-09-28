@@ -1,0 +1,18 @@
+---
+title: Introducing Agen
+description: Why we built a local-first terminal agent.
+date: 2025-05-01
+tags: [announcement, architecture]
+---
+
+# Introducing Agen
+
+Agen is a Windows-only CLI packaged with Node SEA. We built it for engineers who demand deterministic automation without shipping code to third-party clouds.
+
+## Local-first
+
+Agen never leaves `%USERPROFILE%\\Desktop\\AgenWS`. Plans reference absolute paths and commit artifacts with hashed metadata.
+
+## MCP-native
+
+All tooling routes through Model Context Protocol servers launched via Docker. Agen validates digests and restarts once on failure.

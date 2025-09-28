@@ -1,0 +1,46 @@
+---
+title: CLI
+description: Reference for Agen commands.
+---
+
+# CLI reference
+
+## `agen chat`
+
+Starts an interactive chat loop that executes the mandatory pipeline for each task. Use `/model deepseek-reasoner` for expanded reasoning.
+
+## `agen run`
+
+```
+agen run --plan plans/sample.yaml
+```
+
+Executes a YAML plan with sequential validation. The CLI writes artifacts under the current project directory.
+
+## `agen review`
+
+Validates generated diffs. Runs lint, tests, and prompts for manual approval before commit.
+
+## `agen mcp test`
+
+```
+agen mcp test desktop-commander
+```
+
+Launches the specified MCP server and asserts readiness within five seconds.
+
+## `agen traces`
+
+Prints references to execution traces stored alongside `history.json`.
+
+## `agen counters show`
+
+Displays deterministic counters incremented during runs.
+
+## `agen memory`
+
+Reads or writes long-term memory embeddings.
+
+## `agen logs tail`
+
+Streams structured logs emitted via Pino for the active run.
