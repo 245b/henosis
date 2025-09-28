@@ -1,0 +1,20 @@
+---
+title: Troubleshooting
+description: Resolve common Agen issues.
+---
+
+# Troubleshooting
+
+## MCP server fails to start
+
+- Confirm Docker Desktop is running.
+- Validate the image digest matches the pinned value in `config.json`.
+- Run `agen mcp test <server>` to inspect stderr output.
+
+## Pipeline pauses at SequentialThinking
+
+SequentialThinking enforces a 30-minute window. Use `/model deepseek-reasoner` for long-form reasoning or cancel with `Ctrl+C` to abort.
+
+## Filesystem writes blocked
+
+Ensure the project path lives under `%USERPROFILE%\\Desktop\\AgenWS`. Agen refuses to modify files outside the workspace.

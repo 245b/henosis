@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "types": [
+      "@types/node",
+      "@types/react",
+      "@types/react-dom",
+      "@testing-library/jest-dom",
+      "vitest/globals"
+    ],
+    "paths": {
+      "@/components/*": ["components/*"],
+      "@/lib/*": ["src/lib/*"],
+      "@/content/*": ["content/*"],
+      "@/styles/*": ["app/*"],
+      "@/config": ["./src/config"],
+      "@/types/*": ["src/types/*"],
+      "@/config/*": ["src/config/*"],
+      "@/hooks/*": ["src/hooks/*"]
+    },
+    "baseUrl": ".",
+    "allowImportingTsExtensions": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", "**/*.mdx", "**/*.md", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

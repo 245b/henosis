@@ -1,0 +1,20 @@
+---
+title: Recipes
+description: End-to-end flows with Agen.
+---
+
+# Recipes
+
+## Research and build
+
+1. `agen project new q4-report`
+2. `agen run --plan plans/research.yaml`
+3. Review artifacts under `artifacts/research/`
+4. `agen run --plan plans/build.yaml`
+5. `agen review`
+
+## Deterministic release
+
+1. `agen chat` to scope tasks.
+2. Capture traces with `agen traces`.
+3. Export press assets using `npm run generate:og` and `node scripts/make-presskit.ts`.
