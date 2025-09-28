@@ -1,0 +1,43 @@
+---
+title: "CLI"
+description: "Command reference"
+order: 3
+---
+
+## Commands
+
+### `Agent chat`
+
+Interactive session running the full pipeline for each task. Accepts `/model` directives to switch between `deepseek-chat` and `deepseek-reasoner`.
+
+### `Agent run --plan <path>`
+
+Executes a YAML plan non-interactively. Example:
+
+```bash
+Agent run --plan plans/sample.yaml
+```
+
+### `Agent review`
+
+Runs review hooks against the latest artifacts and opens diffs.
+
+### `Agent mcp test <server|all>`
+
+Initializes the specified MCP server over stdio. Fails if the handshake exceeds five seconds.
+
+### `Agent traces`
+
+Prints pipeline trace metadata for the current project.
+
+### `Agent counters show`
+
+Displays instrumentation counters for each MCP step.
+
+### `Agent memory`
+
+Manages stored heuristics. Use `Agent memory purge` to clear entries.
+
+### `Agent logs tail`
+
+Streams the latest logs in follow mode.

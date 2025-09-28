@@ -1,0 +1,21 @@
+---
+title: "Troubleshooting"
+description: "Resolve common issues"
+order: 7
+---
+
+## Docker unavailable
+
+Agen halts if Docker commands fail. Ensure Docker Desktop is running and the specified image digests are present locally.
+
+## SequentialThinking timeout
+
+The pipeline allocates exactly thirty minutes. If a plan requires more time, split the task or run SequentialThinking manually with `Agent chat`.
+
+## Filesystem permission denied
+
+Verify the workspace path exists and you have write permissions under `%USERPROFILE%\Desktop\AgenWS\`.
+
+## Reset configuration
+
+Delete `config.json` and rerun `Agent config init`. The command prompts before recreating the file.

@@ -1,0 +1,53 @@
+[
+  {
+    "slug": "index",
+    "title": "Start here",
+    "description": "Overview of Agen concepts",
+    "headings": ["Welcome", "Core concepts"]
+  },
+  {
+    "slug": "install",
+    "title": "Install",
+    "description": "Setup requirements",
+    "headings": ["Requirements", "Steps", "macOS and Linux"]
+  },
+  {
+    "slug": "cli",
+    "title": "CLI",
+    "description": "Command reference",
+    "headings": ["Commands"]
+  },
+  {
+    "slug": "plans",
+    "title": "Plans",
+    "description": "YAML plan schema",
+    "headings": ["Schema", "Validation", "Artifacts"]
+  },
+  {
+    "slug": "mcp",
+    "title": "MCP",
+    "description": "Connecting MCP servers",
+    "headings": ["Overview", "Configuration", "Failure handling"]
+  },
+  {
+    "slug": "recipes",
+    "title": "Recipes",
+    "description": "End-to-end examples",
+    "headings": [
+      "Update dependency across modules",
+      "Generate documentation site",
+      "Bootstrap project memory"
+    ]
+  },
+  {
+    "slug": "troubleshooting",
+    "title": "Troubleshooting",
+    "description": "Resolve common issues",
+    "headings": [
+      "Docker unavailable",
+      "SequentialThinking timeout",
+      "Filesystem permission denied",
+      "Reset configuration"
+    ]
+  }
+]

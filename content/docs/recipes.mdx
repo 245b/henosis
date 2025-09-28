@@ -1,0 +1,22 @@
+---
+title: "Recipes"
+description: "End-to-end examples"
+order: 6
+---
+
+## Update dependency across modules
+
+1. Create `plans/update-dependency.yaml` with fetch, plan, apply, and review steps.
+2. Run `Agent run --plan plans/update-dependency.yaml`.
+3. Inspect `history.json` to confirm each artifact before committing changes.
+
+## Generate documentation site
+
+1. Author a plan that invokes Desktop-Commander to scaffold docs.
+2. Use Filesystem actions to write Markdown under `/docs`.
+3. Run Review to ensure lint and tests pass.
+
+## Bootstrap project memory
+
+1. Execute `Agent chat` and describe the project baseline.
+2. Approve the SequentialThinking summary to persist heuristics in Memory.

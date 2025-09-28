@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+*.log
+.env*
+playwright-report
+coverage
+.DS_Store
+public/presskit.zip
+tsconfig.tsbuildinfo
